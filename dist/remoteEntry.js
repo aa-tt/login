@@ -1,0 +1,1 @@
+import{n as e,t}from"./assets/virtual_mf-REMOTE_ENTRY_ID___mfe_internal__login__remoteEntry_js-D9Qd7w_3.js";export{t as get,e as init};

@@ -1,0 +1,1 @@
+import{t as e}from"./_virtual_mf___mfe_internal__login__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__.js-DZWz4jCy.js";function t(){return e(`section`,{"data-testid":`login`,children:e(`h1`,{children:`Hello from login`})})}export{t};
